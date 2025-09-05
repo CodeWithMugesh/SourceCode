@@ -22,6 +22,7 @@
 
 void main()
 {
+	// Implements BTS-3
    	int counter=1,blcount,preset;
 	char slow=0;
       
@@ -117,6 +118,7 @@ void main()
 		blcount++;
 	}
 }
+
 
 
 
