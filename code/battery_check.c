@@ -16,6 +16,7 @@
 #include "cruise_control_r13_v0_private.h"
 
 // Implements CLS_SW_Mgmt_Req_2
+// Implements BTS-1
 void bvcheck()													//this section is working correctly
 {	
 
@@ -70,6 +71,7 @@ void solarconditioncheck()
 	mcr = 1;													//mains charger OFF
 	}
 }
+
 
 
 
