@@ -18,7 +18,7 @@
 
 void mainscheck()												//this section is working correctly
 {	
-// Implements UPS_DESIGN_REQ005
+// Implements CLS_SW_L2_Req_1
 
 		if(!t2)
 		{	
@@ -63,7 +63,7 @@ void mainscheck()												//this section is working correctly
 void disp()														//this section is working correctly
 	{															//to display loaad on mains/invertor.
 
-// Implements UPS_DESIGN_REQ006
+// Implements CLS_SW_L2_Req_3
 	if(bvf)
 		{
 			if(orc==1)
@@ -77,6 +77,7 @@ void disp()														//this section is working correctly
 			}
 		}
 	}
+
 
 
 
