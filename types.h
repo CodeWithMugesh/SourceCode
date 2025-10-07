@@ -58,7 +58,7 @@ typedef struct _BlockIO {
 } BlockIO;
 
 /* Block states (auto storage) for system: '<Root>' */
-typedef struct D_Work_tag {
+typedef struct D_Work_tag {             // Implements CLS_SW_Mgmt_Req_7
   real_T Unit_Delay_DSTATE;             /* <S3>/Unit Delay */
   CSm0_c1_cruise_control_r13_v0_C SFunction_d_ChartInstance; /* <S4>/ SFunction  */
   CSm0_c2_cruise_control_r13_v0_C SFunction_a_ChartInstance; /* <S6>/ SFunction  */
@@ -909,3 +909,4 @@ extern Parameters rtP;                  /* parameters */
  */
 
 #endif                                  /* _RTW_HEADER_cruise_control_r13_v0_h_ */
+
