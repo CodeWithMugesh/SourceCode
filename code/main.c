@@ -22,7 +22,7 @@
 
 void main()
 {
-	// Implements SP-1,SP-3
+	// Implements SP-1,SP-3,CLS_SW_Mgmt_Req_3
    	int counter=1,blcount,preset;
 	char slow=0;
       
@@ -118,6 +118,7 @@ void main()
 		blcount++;
 	}
 }
+
 
 
 
